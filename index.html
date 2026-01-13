@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="main">
+        <div>
+            <h1 class="home-font">HOME</h1>
+            <div class="section"><h1 id="number1">0</h1></div>
+            <div class="btn">
+                <button class="increase-by-1" onclick="increaseBy1()">+1</button>
+                <button class="increase-by-2"onclick="increaseBy2()">+2</button>
+                <button class="increase-by-3" onclick="increaseBy3()">+3</button>
+            </div>
+        </div>
+        <div>
+            <h1 class="home-font">GUEST</h1>
+            <div class="section"><h1 id="number2">0</h1></div>
+             <div class="btn">
+                <button class="increase-by-1" onclick="increaseBy10()">+1</button>
+                <button class="increase-by-2"onclick="increaseBy20()">+2</button>
+                <button class="increase-by-3" onclick="increaseBy30()">+3</button>
+            </div>
+        </div>
+    </div>
+    <div><button onclick="reset()" id="resetBtn">RESET</button></div>
+    <script src="script.js"></script>
+</body>
+</html>
